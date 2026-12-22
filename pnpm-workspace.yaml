@@ -1,0 +1,7 @@
+allowBuilds:
+  esbuild: true
+minimumReleaseAgeExclude:
+  - '@pacha-cms/adapter-mongoose@0.1.0'
+  - '@pacha-cms/adapter-sqlite@0.1.0'
+  - '@pacha-cms/core@0.1.0'
+  - viracocha@2.0.0
