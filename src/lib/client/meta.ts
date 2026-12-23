@@ -32,6 +32,7 @@ export function userMetadata(
 		photo: {
 			label: t('columns.photo'),
 			type: AttributeType.file,
+			accept: 'image/*',
 			component: AvatarCell,
 			autocomplete: 'photo',
 			sortable: false,
