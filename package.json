@@ -1,6 +1,6 @@
 {
 	"name": "@pacha-cms/chakana",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Users, roles, permissions and authentication for SvelteKit, with optional tenants, on pacha's collections (memory, SQLite, Mongo).",
 	"license": "MIT",
 	"author": "Ezequiel Puerta",
@@ -56,11 +56,11 @@
 		}
 	},
 	"peerDependencies": {
+		"@pacha-cms/core": "^0.1.0",
 		"@sveltejs/kit": "^2.0.0",
 		"daisyui": "^5.0.0",
-		"@pacha-cms/core": "^0.1.0",
-		"viracocha": "^2.0.0",
 		"svelte": "^5.0.0",
+		"viracocha": "^2.1.0",
 		"vitest": "^4.0.0"
 	},
 	"peerDependenciesMeta": {
@@ -76,6 +76,9 @@
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
+		"@pacha-cms/adapter-mongoose": "^0.1.0",
+		"@pacha-cms/adapter-sqlite": "^0.1.0",
+		"@pacha-cms/core": "^0.1.0",
 		"@sveltejs/kit": "^2.63.0",
 		"@sveltejs/package": "^2.5.8",
 		"@sveltejs/vite-plugin-svelte": "^7.1.2",
@@ -86,9 +89,6 @@
 		"eslint-plugin-svelte": "^3.19.0",
 		"globals": "^17.6.0",
 		"mongoose": "^9.6.3",
-		"@pacha-cms/core": "^0.1.0",
-		"@pacha-cms/adapter-mongoose": "^0.1.0",
-		"@pacha-cms/adapter-sqlite": "^0.1.0",
 		"prettier": "^3.8.3",
 		"prettier-plugin-svelte": "^4.1.0",
 		"publint": "^0.3.21",
@@ -96,7 +96,7 @@
 		"svelte-check": "^4.6.0",
 		"typescript": "^6.0.3",
 		"typescript-eslint": "^8.60.1",
-		"viracocha": "^2.0.0",
+		"viracocha": "^2.1.0",
 		"vite": "^8.0.16",
 		"vitest": "^4.1.8"
 	}
